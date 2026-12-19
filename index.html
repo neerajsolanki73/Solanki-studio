@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#f7f3ed" />
+    <script>
+      // Apply the saved theme before anything is drawn. Light is the default.
+      try { document.documentElement.dataset.theme = localStorage.getItem('solanki.theme') === 'dark' ? 'dark' : 'light' }
+      catch { document.documentElement.dataset.theme = 'light' }
+    </script>
+    <!-- Dark from the first moment, like the splash that follows, until the app has drawn something. -->
+    <style>@media (scripting: enabled) { #root:empty { position: fixed; inset: 0; background: #171512 } }</style>
+    <title>SOLANKI Studio | Luxury Interior Design &amp; Architecture</title>
+    <meta
+      name="description"
+      content="Spaces that inspire, design that lasts. SOLANKI Studio designs luxury homes, workplaces and hotels around natural light, honest materials and the way people live."
+    />
+    <meta property="og:site_name" content="SOLANKI Studio" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "SOLANKI Studio",
+        "description": "Interior design and architecture studio for luxury residential, commercial and hospitality projects.",
+        "foundingDate": "2011",
+        "address": { "@type": "PostalAddress", "addressLocality": "New York", "addressCountry": "US" },
+        "areaServed": "Worldwide"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>SOLANKI Studio needs JavaScript to display its portfolio. Please enable it and reload.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

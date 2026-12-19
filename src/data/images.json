@@ -1,0 +1,358 @@
+{
+  "terra-living": {
+    "w": 6144,
+    "h": 3240
+  },
+  "terra-entry": {
+    "w": 3240,
+    "h": 5760
+  },
+  "terra-reading": {
+    "w": 4500,
+    "h": 8000
+  },
+  "terra-lounge": {
+    "w": 4096,
+    "h": 4096
+  },
+  "terra-evening": {
+    "w": 4096,
+    "h": 4096
+  },
+  "ironbark-noon": {
+    "w": 4500,
+    "h": 3000
+  },
+  "ironbark-dusk": {
+    "w": 4500,
+    "h": 3000
+  },
+  "ironbark-living": {
+    "w": 4500,
+    "h": 3060
+  },
+  "ironbark-dining": {
+    "w": 4500,
+    "h": 3000
+  },
+  "ironbark-kitchen": {
+    "w": 4500,
+    "h": 3000
+  },
+  "ironbark-bath": {
+    "w": 4500,
+    "h": 3000
+  },
+  "ironbark-bedroom": {
+    "w": 4500,
+    "h": 3000
+  },
+  "ironbark-terrace": {
+    "w": 4500,
+    "h": 3000
+  },
+  "ironbark-entry": {
+    "w": 3000,
+    "h": 4500
+  },
+  "ironbark-lounge": {
+    "w": 4500,
+    "h": 3065
+  },
+  "saltbox-street": {
+    "w": 6720,
+    "h": 4480
+  },
+  "saltbox-night": {
+    "w": 6720,
+    "h": 4480
+  },
+  "saltbox-living": {
+    "w": 6720,
+    "h": 4480
+  },
+  "saltbox-poolroom": {
+    "w": 6720,
+    "h": 4480
+  },
+  "saltbox-bath": {
+    "w": 4480,
+    "h": 6720
+  },
+  "saltbox-pool": {
+    "w": 4480,
+    "h": 6720
+  },
+  "saltbox-stair": {
+    "w": 6720,
+    "h": 4480
+  },
+  "alabastra-pool": {
+    "w": 5969,
+    "h": 3979
+  },
+  "alabastra-living": {
+    "w": 6240,
+    "h": 4160
+  },
+  "alabastra-salon": {
+    "w": 6000,
+    "h": 4000
+  },
+  "alabastra-bath": {
+    "w": 5986,
+    "h": 3991
+  },
+  "cala-exterior": {
+    "w": 3024,
+    "h": 3024
+  },
+  "cala-breakfast": {
+    "w": 3648,
+    "h": 5472
+  },
+  "cala-bedroom": {
+    "w": 6000,
+    "h": 4000
+  },
+  "cala-bath": {
+    "w": 6016,
+    "h": 4016
+  },
+  "obsidian-arch": {
+    "w": 3840,
+    "h": 2160
+  },
+  "obsidian-bedroom": {
+    "w": 6144,
+    "h": 3900
+  },
+  "obsidian-guest": {
+    "w": 6000,
+    "h": 6000
+  },
+  "obsidian-stair": {
+    "w": 6000,
+    "h": 4000
+  },
+  "ivoire-salon": {
+    "w": 5688,
+    "h": 4166
+  },
+  "ivoire-hearth": {
+    "w": 3000,
+    "h": 4000
+  },
+  "ivoire-family": {
+    "w": 6912,
+    "h": 3888
+  },
+  "ivoire-bedroom": {
+    "w": 6912,
+    "h": 3888
+  },
+  "kontor-meeting": {
+    "w": 2301,
+    "h": 1536
+  },
+  "kontor-hall": {
+    "w": 2301,
+    "h": 1536
+  },
+  "kontor-corridor": {
+    "w": 2301,
+    "h": 1536
+  },
+  "kontor-board": {
+    "w": 4000,
+    "h": 2662
+  },
+  "norr-lounge": {
+    "w": 3762,
+    "h": 2508
+  },
+  "norr-floor": {
+    "w": 3000,
+    "h": 2000
+  },
+  "norr-window": {
+    "w": 5472,
+    "h": 3648
+  },
+  "nocturne-dining": {
+    "w": 5596,
+    "h": 3731
+  },
+  "nocturne-bar": {
+    "w": 4032,
+    "h": 3024
+  },
+  "nocturne-brasserie": {
+    "w": 5439,
+    "h": 3626
+  },
+  "sila-deck": {
+    "w": 4032,
+    "h": 2688
+  },
+  "sila-suite": {
+    "w": 5775,
+    "h": 3850
+  },
+  "sila-morning": {
+    "w": 3750,
+    "h": 2500
+  },
+  "sila-garden": {
+    "w": 3456,
+    "h": 2304
+  },
+  "selene-court": {
+    "w": 4896,
+    "h": 3264
+  },
+  "selene-suite": {
+    "w": 5472,
+    "h": 3648
+  },
+  "selene-roof": {
+    "w": 4288,
+    "h": 2848
+  },
+  "loft-living": {
+    "w": 4000,
+    "h": 3000
+  },
+  "loft-window": {
+    "w": 4000,
+    "h": 3000
+  },
+  "gallery-wall": {
+    "w": 4000,
+    "h": 3000
+  },
+  "marble-kitchen": {
+    "w": 6313,
+    "h": 4368
+  },
+  "oak-corridor": {
+    "w": 4000,
+    "h": 6000
+  },
+  "drawing-board": {
+    "w": 6000,
+    "h": 3376
+  },
+  "armchair": {
+    "w": 3400,
+    "h": 3000
+  },
+  "studio-table": {
+    "w": 7678,
+    "h": 5038
+  },
+  "facade-light": {
+    "w": 2400,
+    "h": 1600
+  },
+  "pavilion-pool": {
+    "w": 3729,
+    "h": 2486
+  },
+  "mumbai-living": {
+    "w": 6048,
+    "h": 4024
+  },
+  "mumbai-bedroom": {
+    "w": 4800,
+    "h": 6000
+  },
+  "mumbai-dining": {
+    "w": 2908,
+    "h": 3878
+  },
+  "mumbai-stair": {
+    "w": 3648,
+    "h": 5472
+  },
+  "hotel-lobby": {
+    "w": 6000,
+    "h": 4000
+  },
+  "hotel-suite": {
+    "w": 4032,
+    "h": 3024
+  },
+  "hotel-room": {
+    "w": 4032,
+    "h": 3024
+  },
+  "hotel-salon": {
+    "w": 4048,
+    "h": 3036
+  },
+  "london-before": {
+    "w": 6720,
+    "h": 4480
+  },
+  "london-after": {
+    "w": 6000,
+    "h": 4000
+  },
+  "london-kitchen": {
+    "w": 3000,
+    "h": 4000
+  },
+  "london-corner": {
+    "w": 4032,
+    "h": 3024
+  },
+  "villa-courtyard": {
+    "w": 6240,
+    "h": 4160
+  },
+  "client-1": {
+    "w": 3974,
+    "h": 5000
+  },
+  "client-2": {
+    "w": 3569,
+    "h": 5354
+  },
+  "client-3": {
+    "w": 3744,
+    "h": 5616
+  },
+  "client-4": {
+    "w": 5760,
+    "h": 3840
+  },
+  "client-5": {
+    "w": 5184,
+    "h": 3456
+  },
+  "client-6": {
+    "w": 3744,
+    "h": 5616
+  },
+  "team-1": {
+    "w": 4016,
+    "h": 6016
+  },
+  "team-2": {
+    "w": 3000,
+    "h": 4499
+  },
+  "team-3": {
+    "w": 4000,
+    "h": 6000
+  },
+  "team-4": {
+    "w": 3149,
+    "h": 4724
+  },
+  "room-render": {
+    "w": 2000,
+    "h": 1334
+  }
+}
