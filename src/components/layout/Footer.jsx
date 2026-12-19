@@ -35,7 +35,7 @@ export default function Footer() {
           <ul className="text-ivory/80">
             <li><a href={`tel:${site.phone.replace(/\s/g, '')}`} className="flex items-center gap-3 py-1.5 transition-colors hover:text-gold"><Phone {...icon} />{site.phone}</a></li>
             <li className="flex items-center gap-3 py-1.5"><Mail {...icon} />{site.email}</li>
-            <li className="flex items-center gap-3 py-1.5"><MapPin {...icon} />{site.city}, USA</li>
+            <li className="flex items-center gap-3 py-1.5"><MapPin {...icon} />{site.footerLocation}</li>
           </ul>
         </div>
         <div className="col-span-2 md:col-span-2 xl:col-span-1">

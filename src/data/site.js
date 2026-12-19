@@ -4,10 +4,12 @@ export const site = {
   name: 'SOLANKI Studio',
   description:
     'Spaces that inspire, design that lasts. SOLANKI Studio designs luxury homes, workplaces and hotels around natural light, honest materials and the way people live.',
-  email: 'hello@solankistudio.com',
+  email: 'example@solankis.com',
   phone: '+91 98765 43210',
   whatsapp: '447700900142',
   city: 'New York',
+  // Shown in the footer only. The other pages use the city and address.
+  footerLocation: 'Indore, India',
   address: ['New York, NY', 'United States'],
   tagline: 'Design. Inspire. Transform.',
   // Search text for the map on the contact page. Set to '' to hide the map link.
