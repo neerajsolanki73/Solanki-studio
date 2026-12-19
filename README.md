@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SOLANKI Studio
 
 Website for a premium interior design and architecture studio, with a budget calculator, a 3D room, consultation booking, a client portal and an admin dashboard.
@@ -82,3 +83,6 @@ Upload `dist/` to any static host. Addresses such as `/projects/nocturne` need a
 - Have the privacy policy and terms checked. They are sample text.
 - Use your own photography. Photos come from Unsplash under the [Unsplash License](https://unsplash.com/license). They show other designers' work, and the portraits show people unconnected to the studio. `room-render` is rendered from this site's own 3D room.
 - Connect a server with real authentication before storing any client data.
+=======
+# Solanki-studio
+>>>>>>> main
